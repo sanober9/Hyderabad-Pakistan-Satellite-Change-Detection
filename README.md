@@ -1,42 +1,59 @@
-# Hyderabad Pakistan Satellite Image Change Detection (2020–2025)
+# Satellite Image-Based Vegetation Change Detection in Hyderabad, Pakistan (2020–2025)
 
 ## Project Overview
-This project investigates vegetation changes in Hyderabad, Sindh, Pakistan, using Sentinel-2 satellite imagery from 2020 and 2025.
+This project analyzes vegetation changes in Hyderabad, Sindh, Pakistan, using Sentinel-2 satellite imagery from 2020 and 2025.
 
-## Objectives
-- Analyze satellite imagery from two different years.
-- Calculate Normalized Difference Vegetation Index (NDVI).
-- Compare vegetation distribution between 2020 and 2025.
-- Generate a preliminary vegetation change detection map.
+The study uses the Normalized Difference Vegetation Index (NDVI) and cloud masking to examine changes in vegetation greenness.
 
-## Technologies Used
-- Python
-- Google Colab
-- Sentinel-2 Satellite Imagery
-- Rasterio
-- NumPy
-- Matplotlib
-- Microsoft Planetary Computer
+## Study Area
+- Location: Hyderabad, Sindh, Pakistan
+- Satellite: Sentinel-2
+- Study Period: 2020–2025
+- Spatial Resolution: 10 metres
+
+## Methodology
+1. Sentinel-2 satellite image acquisition.
+2. Satellite band processing and reflectance correction.
+3. NDVI calculation.
+4. Scene Classification Layer (SCL) cloud masking.
+5. Vegetation identification using NDVI threshold (NDVI > 0.3).
+6. Vegetation area estimation.
+7. Change analysis and visualization.
 
 ## Preliminary Results
 
-| Parameter | Result |
+| Year | Cloud-free vegetation area |
 |---|---:|
-| Vegetation area (2020) | 247.75 km² |
-| Vegetation area (2025) | 182.65 km² |
-| Estimated area change | -65.09 km² |
-| Percentage change | -26.27% |
+| 2020 | 170.7 km² |
+| 2025 | 300.5 km² |
+| Difference | +129.8 km² |
 
-*Note: These are preliminary NDVI-threshold estimates and require cloud masking and validation before being interpreted as confirmed vegetation loss.*
+**Note:** These are preliminary estimates. Cloud-free coverage differs between the two years, so the area difference should not be interpreted as confirmed vegetation expansion.
 
-## Project Output
-See `Hyderabad_Vegetation_Change_Map.png` for the preliminary change map.
+## Project Files
+- `Satellite_Image_Change_Detection_Hyderabad.ipynb` – Analysis notebook.
+- `Hyderabad_Corrected_Vegetation_Comparison.png` – Vegetation comparison.
+- `Hyderabad_NDVI_Change_Area.png` – Area change visualization.
+- `Hyderabad_NDVI_Change_Map.png` – NDVI change map.
+- `Hyderabad_NDVI_Change_Results.csv` – Numerical results.
 
-## Current Status
-NDVI-based preliminary change analysis completed. Random Forest classification and accuracy assessment are not yet implemented.
+## Tools and Technologies
+- Python
+- Google Colab
+- NumPy
+- Rasterio
+- Matplotlib
+- Sentinel-2 Satellite Data
+- NDVI and Remote Sensing
 
-## Research Area
-Hyderabad, Sindh, Pakistan.
+## Limitations
+- Different cloud-free coverage between the two years.
+- Single selected satellite scene per year.
+- Results are preliminary and require further validation.
 
 ## Author
 Sanobar Asghar
+
+Computer Systems Engineering
+
+Pakistan
