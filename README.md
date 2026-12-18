@@ -28,7 +28,16 @@ The study uses the Normalized Difference Vegetation Index (NDVI) and cloud maski
 | 2025 | 300.5 km² |
 | Difference | +129.8 km² |
 
-**Note:** These are preliminary estimates. Cloud-free coverage differs between the two years, so the area difference should not be interpreted as confirmed vegetation expansion.
+## Visual Results
+
+### Vegetation Comparison
+![Vegetation Comparison](Hyderabad_Corrected_Vegetation_Comparison.png)
+
+### NDVI Change Area
+![NDVI Change Area](Hyderabad_NDVI_Change_Area.png)
+
+### NDVI Change Map
+![NDVI Change Map](Hyderabad_NDVI_Change_Map.png)
 
 ## Project Files
 - `Satellite_Image_Change_Detection_Hyderabad.ipynb` – Analysis notebook.
